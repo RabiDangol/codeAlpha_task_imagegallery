@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Image Gallery</h1>
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="hollywood">Hollywood</button>
+        <button class="filter-btn" data-category="thailand">Thailand</button>
+        <button class="filter-btn" data-category="chinese">
+          Chinese Actors
+        </button>
+        <button class="filter-btn" data-category="wangyibo">Wang Yibo</button>
+      </div>
+    </header>
+    <main>
+      <div class="gallery">
+        <!-- Hollywood Images -->
+        <div class="gallery-item hollywood" data-category="hollywood">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2-rZ9sG7rgYajDCmmKOLVNputLtdn00E25A&s"
+            alt="Hollywood Actor 1"
+          />
+        </div>
+        <div class="gallery-item hollywood" data-category="hollywood">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx5rcYElJvOJCfF2KoT7kEi7HdLeyADJflVFqVv7m4Hw&s"
+            alt="Hollywood Actress 1"
+          />
+        </div>
+        <div class="gallery-item hollywood" data-category="hollywood">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVzW18Hd93ikT3h9zcSjr4taBgok8LZk2mc5nGbu0L&s"
+            alt="Hollywood Movie 1"
+          />
+        </div>
+        <div class="gallery-item hollywood" data-category="hollywood">
+          <img
+            src="https://iansportalimages.s3.amazonaws.com/thumbnails/202505193406997.jpg"
+            alt="Hollywood Celebrity 1"
+          />
+        </div>
+        <div class="gallery-item hollywood" data-category="hollywood">
+          <img
+            src="https://m.media-amazon.com/images/M/MV5BMTQ3ODE2NTMxMV5BMl5BanBnXkFtZTgwOTIzOTQzMjE@._V1_.jpg"
+            alt="Hollywood Star 1"
+          />
+        </div>
+
+        <!-- Thailand Images -->
+        <div class="gallery-item thailand" data-category="thailand">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0452/8570/3830/files/7_cda08772-0280-4567-840e-9e6180599c5b_480x480.jpg?v=1616036653"
+            alt="Thailand Beach 1"
+          />
+        </div>
+        <div class="gallery-item thailand" data-category="thailand">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGWielesVcx1yz8GNaIRXU3exDvxSDyHBy2w&s"
+            alt="Thailand Temple 1"
+          />
+        </div>
+        <div class="gallery-item thailand" data-category="thailand">
+          <img
+            src="https://ling-app.com/wp-content/uploads/2024/03/popular-thai-actresses-mook-ling-app.jpg"
+            alt="Thailand Landscape 1"
+          />
+        </div>
+        <div class="gallery-item thailand" data-category="thailand">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhAJ25j0lVZ4IBW3lkhpjikeGdQ84OuJuQUA&s"
+            alt="Thailand City 1"
+          />
+        </div>
+        <div class="gallery-item thailand" data-category="thailand">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2_5whMPuK0Vdg6BRX-7QANANMZEKSca96gw&s"
+            alt="Thailand Food 1"
+          />
+        </div>
+
+        <!-- Chinese Actors Images -->
+        <div class="gallery-item chinese" data-category="chinese">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4EDtShiQWsldZy9xj2hDJ_6HYkYuR1xXcfiQ4zTIXGw&s"
+            alt="Chinese Actor 1"
+          />
+        </div>
+        <div class="gallery-item chinese" data-category="chinese">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPpiGgXyb2Fk-RiuZk6vmXfxCoI1GszcwG5c18jPTgbw&s"
+            alt="Chinese Actress 1"
+          />
+        </div>
+        <div class="gallery-item chinese" data-category="chinese">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAoU-ex53TVvrbEDxzYrYF9I8-UiVbj7l7tA&s"
+            alt="Chinese Film 1"
+          />
+        </div>
+        <div class="gallery-item chinese" data-category="chinese">
+          <img
+            src="https://i.pinimg.com/originals/5e/ee/e1/5eeee15c90493285834faf7fcd77a1e1.jpg"
+            alt="Chinese Celebrity 1"
+          />
+        </div>
+        <div class="gallery-item chinese" data-category="chinese">
+          <img
+            src="https://i.pinimg.com/736x/f7/da/b7/f7dab74b4a12d8067f468be2b5a4a25b.jpg"
+            alt="Chinese Star 1"
+          />
+        </div>
+
+        <!-- Wang Yibo Images -->
+        <div class="gallery-item wangyibo" data-category="wangyibo">
+          <img
+            src="https://i.redd.it/wang-yibo-is-an-actor-dancer-racer-singer-and-now-rock-v0-651q31ll286f1.jpg?width=1080&format=pjpg&auto=webp&s=10a18c6f9f25d09fb3cc832a74063b8dae578366"
+            alt="Wang Yibo 1"
+          />
+        </div>
+        <div class="gallery-item wangyibo" data-category="wangyibo">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrSjz7QnT1ipjSD1wrPBwjQxtZUEoL7TPvAg&s"
+            alt="Wang Yibo 2"
+          />
+        </div>
+        <div class="gallery-item wangyibo" data-category="wangyibo">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4EDtShiQWsldZy9xj2hDJ_6HYkYuR1xXcfiQ4zTIXGw&s"
+            alt="Wang Yibo 3"
+          />
+        </div>
+        <div class="gallery-item wangyibo" data-category="wangyibo">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4qBpqmsQaiEnQE8oPf6zlYxvvAERlxYcq1mMzWNbWLg&s"
+            alt="Wang Yibo 4"
+          />
+        </div>
+        <div class="gallery-item wangyibo" data-category="wangyibo">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe1adVNQ9YlSk-cRoUrWY1ZaRWWwe_3LKEPQ&s"
+            alt="Wang Yibo 5"
+          />
+        </div>
+      </div>
+    </main>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+      <span class="close">&times;</span>
+      <img class="lightbox-content" id="lightbox-img" />
+      <a class="prev" id="prev-btn">&#10094;</a>
+      <a class="next" id="next-btn">&#10095;</a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
